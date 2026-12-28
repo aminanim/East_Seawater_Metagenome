@@ -1,0 +1,13 @@
+month	month_number	month_name	season	srx	srr
+jan	1	January	winter	SRX17478415	SRR21474786
+feb	2	February	winter	SRX17478416	SRR21474785
+mar	3	March	spring	SRX17478419	SRR21474782
+apr	4	April	spring	SRX17478420	SRR21474781
+may	5	May	spring	SRX17478421	SRR21474780
+jun	6	June	summer	SRX17478422	SRR21474779
+jul	7	July	summer	SRX17478423	SRR21474778
+aug	8	August	summer	SRX17478424	SRR21474777
+sep	9	September	autumn	SRX17478425	SRR21474776
+oct	10	October	autumn	SRX17478426	SRR21474775
+nov	11	November	autumn	SRX17478417	SRR21474784
+dec	12	December	winter	SRX17478418	SRR21474783

@@ -111,13 +111,3 @@ the environment that ran the step in question:
 | CARD | as loaded by RGI 6.0.4 |
 | VFDB | full protein set |
 | BacMet2 | 2.0, experimentally confirmed set |
-
-## Statistics and figures
-
-| Package | Version |
-|---|---|
-| R | 4.4.3 |
-| vegan | 2.6-10 |
-| rstatix | 0.7.2 |
-| ggplot2 | 4.0.3 |
-| DESeq2 | 1.46.0 |

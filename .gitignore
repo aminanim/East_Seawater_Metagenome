@@ -1,0 +1,29 @@
+# Sequence data and alignments are not version controlled
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.fasta
+*.fa
+*.fna
+*.faa
+*.bam
+*.bam.bai
+*.sam
+
+# Tool outputs
+*.tsv.gz
+*.log
+logs/
+tmp/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+*~
+*.swp

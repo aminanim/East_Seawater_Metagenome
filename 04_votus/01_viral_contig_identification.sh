@@ -32,7 +32,8 @@ for month in "${MONTHS[@]}"; do
         -i "$contigs" \
         -f nucl \
         -t "$THREADS" \
-        -folder "${workdir}/vibrant"
+        -folder "${workdir}/vibrant"\
+        -virome
 
     echo "[$(date +%T)] ${month}: geNomad"
     genomad end-to-end \

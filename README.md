@@ -38,9 +38,7 @@ monthly assemblies, which in turn feed four parallel branches.
 │
 ├── 03_mags/                      Binning → refinement → dereplication → annotation
 ├── 04_votus/                     Viral contig identification → clustering → annotation
-├── 05_gene_catalog/              Contig pooling → ORFs → clustering → quantification
-│
-└── 06_downstream_analysis/       How the resulting tables were analysed in R
+└── 05_gene_catalog/              Contig pooling → ORFs → clustering → quantification
 ```
 
 Scripts are numbered in execution order within each directory. A later branch
